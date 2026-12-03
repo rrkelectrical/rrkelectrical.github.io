@@ -2,7 +2,7 @@
 
 A one-page website for RRK Electrical Solutions (Pty) Ltd: services (including PLC, HMI and custom automation), the machines we work on in four groups, about and how a job runs, and a quote request that opens WhatsApp or email with the message ready to send. It's plain HTML and CSS, so it needs no build step and no server, and it can be hosted free on GitHub Pages.
 
-The machine list goes beyond the sheet's Lists tab (which is printed on quotes): CNC machines, shears, hydraulic presses, punching machines, benders, cold saws, drills, grinders, plasma tables, cranes and hoists, conveyors, compressors, pumps and fans, and production lines were added for the website on 3 Dec 2026.
+The machine list goes beyond the sheet's Lists tab (which is printed on quotes): shears, hydraulic presses, punching machines, benders, cold saws, drills, grinders, compressors, pumps and production lines were added for the website on 3 Dec 2026. Owner, 3 Dec: no CNC machines, cranes and hoists, conveyors, fans and extraction, special-purpose machinery or new machine installations for now.
 
 ## Changing contact details
 

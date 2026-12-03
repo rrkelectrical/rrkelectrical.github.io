@@ -209,7 +209,8 @@ h3 { font-size: 1.4rem; }
 }
 @media (max-width: 640px) {
   .utility-row > span:first-child { display: none; }
-  .utility-links { width: 100%; justify-content: space-between; gap: 12px; font-size: .8rem; }
+  .utility-row { min-height: 0; padding: 7px 16px; }
+  .utility-links { width: 100%; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; font-size: .8rem; }
   .cards, .machine-groups { grid-template-columns: 1fr; }
   .trust-row { grid-template-columns: 1fr; }
   .trust-item { padding: 16px 4px; }
@@ -226,5 +227,5 @@ h3 { font-size: 1.4rem; }
   .brand img { width: 40px; height: 40px; }
   .hero-card { padding: 22px; }
   .card { padding: 26px 22px; }
-  .utility-links a[data-mail] { display: none; }
+  .utility-links { font-size: .74rem; }
 }
